@@ -88,9 +88,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ezlynx Domain Security](https://apis.io/security/ezlynx/ezlynx-domain-security/)
-- [Ezlynx Trust Center](https://apis.io/security/ezlynx/ezlynx-trust-center/)
-- [Ezlynx Vulnerability Disclosure](https://apis.io/security/ezlynx/ezlynx-vulnerability-disclosure/)
+- [EZLynx Domain Security](https://apis.io/security/ezlynx/ezlynx-domain-security/)
+- [EZLynx Trust Center](https://apis.io/security/ezlynx/ezlynx-trust-center/)
+- [EZLynx Vulnerability Disclosure](https://apis.io/security/ezlynx/ezlynx-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -98,24 +98,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ezlynx.com)
 - [Documentation](https://www.ezlynx.com/products/ezlynx-api-solutions/)
-- [API reference](https://documenter.getpostman.com/view/17108315/UVXjHahb)
+- [Getting started](https://www.ezlynx.com/why-ezlynx/onboarding-support/)
 - [Sign up](https://www.ezlynx.com/solutions/enterprise/)
+- [Changelog](https://www.ezlynx.com/products/whats-new/)
 - [Blog](https://www.ezlynx.com/blog/)
+- [Security](https://www.ezlynx.com/company/security/)
+- [Compliance](https://www.ezlynx.com/company/security/)
+- [Terms of service](https://www.ezlynx.com/legal/terms-of-use/)
+- [Privacy policy](https://www.ezlynx.com/legal/privacy/)
+- [GitHub](https://github.com/EZLynx)
+- [Status](https://status.ezlynx.com/)
 
 ## API Evangelist rating
 
-**Kin Score 14.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 15.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 21.1 |
+| Access clarity | 21.3 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 10.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -123,7 +130,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -134,10 +141,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 14.9** — Insurance
 
